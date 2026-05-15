@@ -25,8 +25,98 @@
   },
   {
     "id": 5,
-    "nombre": "Sofia Ramirez",
+    "nombre": "Sofia Ramírez",
     "edad": 24,
     "genero": "Femenino"
+  },
+  {
+    "id": 6,
+    "nombre": "Miguel Herrera",
+    "edad": 28,
+    "genero": "Masculino"
+  },
+  {
+    "id": 7,
+    "nombre": "Valentina Castro",
+    "edad": 23,
+    "genero": "Femenino"
+  },
+  {
+    "id": 8,
+    "nombre": "Andrés Morales",
+    "edad": 30,
+    "genero": "Masculino"
+  },
+  {
+    "id": 9,
+    "nombre": "Camila Vargas",
+    "edad": 19,
+    "genero": "Femenino"
+  },
+  {
+    "id": 10,
+    "nombre": "Julián Mendoza",
+    "edad": 26,
+    "genero": "Masculino"
+  },
+  {
+    "id": 11,
+    "nombre": "Isabella Ortega",
+    "edad": 22,
+    "genero": "Femenino"
+  },
+  {
+    "id": 12,
+    "nombre": "Diego Fernández",
+    "edad": 27,
+    "genero": "Masculino"
+  },
+  {
+    "id": 13,
+    "nombre": "Lucía Peña",
+    "edad": 21,
+    "genero": "Femenino"
+  },
+  {
+    "id": 14,
+    "nombre": "Sebastián López",
+    "edad": 29,
+    "genero": "Masculino"
+  },
+  {
+    "id": 15,
+    "nombre": "Mariana Jiménez",
+    "edad": 24,
+    "genero": "Femenino"
+  },
+  {
+    "id": 16,
+    "nombre": "Felipe Sánchez",
+    "edad": 31,
+    "genero": "Masculino"
+  },
+  {
+    "id": 17,
+    "nombre": "Daniela Rojas",
+    "edad": 20,
+    "genero": "Femenino"
+  },
+  {
+    "id": 18,
+    "nombre": "Mateo Guerrero",
+    "edad": 23,
+    "genero": "Masculino"
+  },
+  {
+    "id": 19,
+    "nombre": "Alejandra Ríos",
+    "edad": 25,
+    "genero": "Femenino"
+  },
+  {
+    "id": 20,
+    "nombre": "Samuel Navarro",
+    "edad": 28,
+    "genero": "Masculino"
   }
 ]
