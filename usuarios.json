@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana Torres",
+    "edad": 21,
+    "genero": "Femenino"
+  },
+  {
+    "id": 2,
+    "nombre": "Carlos Ruiz",
+    "edad": 25,
+    "genero": "Masculino"
+  },
+  {
+    "id": 3,
+    "nombre": "Pedro Gómez",
+    "edad": 22,
+    "genero": "Masculino"
+  },
+  {
+    "id": 4,
+    "nombre": "Laura Díaz",
+    "edad": 20,
+    "genero": "Femenino"
+  },
+  {
+    "id": 5,
+    "nombre": "Sofia Ramirez",
+    "edad": 24,
+    "genero": "Femenino"
+  }
+]
