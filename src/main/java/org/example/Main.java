@@ -9,6 +9,9 @@ import org.example.Model.Interaccion;
 import org.example.Model.TipoInteraccion;
 import org.example.Service.InteraccionService;
 
+import java.util.ArrayList;
+import java.util.List;
+
 
 /**
  * Clase principal del sistema
@@ -71,13 +74,10 @@ public class Main {
                 "\n=== GENERANDO AMISTADES ==="
         );
 
-        amistadService.generarLazo(1, 2, 5);
-
-        amistadService.generarLazo(1, 4, 3);
-
-        amistadService.generarLazo(2, 3, 4);
-
-        amistadService.generarLazo(4, 5, 2);
+        List<Integer> idsUsuarios = new ArrayList<>(tabla.obtenerTodos().keySet());
+        amistadService.generarLazosMasivosConCalidades(idsUsuarios);
+        amistadService.mostrarComponentesConectados();
+        amistadService.mostrarArbolesBinariosDeUsuarios();
 
         System.out.println(
                 "\n=== INTERACCIONES ==="
@@ -114,19 +114,11 @@ public class Main {
         // SUGERENCIAS NORMALES
         // =========================
 
-        System.out.println(
-                "\n=== SUGERENCIAS ==="
-        );
-
         sugerenciaService.sugerirAmigos(1);
 
         // =========================
         // SUGERENCIAS FILTRADAS
         // =========================
-
-        System.out.println(
-                "\n=== SUGERENCIAS FILTRADAS ==="
-        );
 
         sugerenciaService.sugerirAmigos(
                 1,

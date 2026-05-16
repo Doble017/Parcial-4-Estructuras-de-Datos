@@ -25,9 +25,15 @@ public class InteraccionService {
 
         Perfil destino = tablaUsuarios.buscarPerfil(interaccion.getUserDestino());
 
+        if (origen == null || destino == null) {
+            System.out.println("Usuario de origen o destino no encontrado");
+            return;
+        }
+
         if(!origen.esAmigo(destino.getUserId())){
 
             System.out.println("No existe amistad");
+            return;
         }
 
         int incremento = calcularIncremento(interaccion.getTipo());
